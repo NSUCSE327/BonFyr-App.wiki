@@ -2,7 +2,7 @@
 
 **Date/Location:** 29-Nov-2020, Google Meet.
 
-**Attendees:** Walidul Alam Ehab (WA) – Chair ,  Mir Sadia Afrin (MS) – Minutes Taker ,  Anusha Mehrin (AM) ,  Tanbin Akter Mitaly (TM).
+**Attendees:** Walidul Alam Ehab (E) – Chair ,  Mir Sadia Afrin (SA) – Minutes Taker ,  Anusha Mehrin (AM) ,  Tanbin Akter Mitaly (TM).
 
 **Start Time:** 11:00pm
 **End Time:** 11:20pm
@@ -18,6 +18,6 @@
 | **Actions** |	**Allocated team members** | **Deadline** |
 | --- | --- | --- |
 | Research Coding Standards | AM , TM | 01/12/2020 |
-| Documentation Tool | WA | 01/12/2020 |
-| Minutes taking | MS | 30/11/2020 |
+| Documentation Tool | E | 01/12/2020 |
+| Minutes taking | SA | 30/11/2020 |
 
