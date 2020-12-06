@@ -16,7 +16,7 @@
 * Update the Coding Standard in GitHub Wiki.
 * Update Documentation Tool in GitHub Wiki.
 
-| **Actions** | **Allocated team members** | **Deadline** |
+| **Actions** | **Allocated Team Members** | **Deadline** |
 |---|---|---|
 | Coding Standard | AM | 07/12/2020 |
 | Documentation Tool | E | 07/12/2020 |
