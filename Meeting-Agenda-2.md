@@ -1,4 +1,4 @@
-# Meeting Agenda - 2
+# Meeting Agenda 2
 Date/Location: 06-December-2020 at 6:12pm in Google Meet.
 ## Information Updates/Reminders
 * We have 4-5 weeks to work on project BonFyr.
