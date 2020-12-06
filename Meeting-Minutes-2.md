@@ -2,7 +2,7 @@
 
 **Date/Location:** 06-Dec-2020, Google Meet.
 
-**Attendees:** Walidul Alam Ehab (E) – Chair ,  Mir Sadia Afrin (S) – Minutes Taker ,  Anusha Mehrin (AM) ,  Tanbin Akter Mitaly (TM).
+**Attendees:** Walidul Alam Ehab (E) – Chair ,  Mir Sadia Afrin (SA) – Minutes Taker ,  Anusha Mehrin (AM) ,  Tanbin Akter Mitaly (TM).
 
 **Start Time:** 06:12pm
 
