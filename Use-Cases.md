@@ -88,3 +88,145 @@ Camper is logged in.
 
 -------------------------------------
 
+# Use case name: Create camp.
+
+**Actor:** Camper (User).
+
+**Scope:** Software System.
+
+**Purpose:** A camper needs to create a campground page which place he have visited to share the information to the web app.
+
+**Type:** Primary.
+
+**Overview:** After navigating to the profile or homepage, camper can choose the create camp option to create a camp page.
+
+## Typical course event:
+| Actor’s Action | System Response |
+|---|---|
+| 1. Actor selects the option ‘create camp’. ||
+|| 2. System gives the place to write information. |
+| 3. Actor enters all the required information. ||
+| 4. Actor saves the information. ||
+|| 5. System adds the information to the database. |
+|| 6. System gives confirmation to the actor and shows the page. |
+| 7. Actor receives confirmation and the created page. ||
+
+## Exception:
+User not logged in or network error.
+
+## Pre-condition:
+User is in the campground home page or profile page.
+
+## Post-condition:
+* **Successful:** Redirect to the specific campground page with a success flash message.
+* **Unsuccessful:** Redirect with an error flash message.
+* **Exception:** Stays on the same page.
+
+-------------------------------------
+
+# Use case name: Edit camp.
+
+**Actor:** Camper (User).
+
+**Scope:** Software System.
+
+**Purpose:** A camper needs to edit the camp page that he created whenever he wants and whenever he needs to update the information about the campground.
+
+**Type:** Primary.
+
+**Overview:** After navigating to the camp page that user has created, he can choose the edit camp option to edit the camp page.
+
+## Typical course event:
+| Actor’s Action | System Response |
+|---|---|
+| 1. Actor selects the option ‘edit camp’. ||
+|| 2. System displays information. |
+| 3. Actor updates all the information. ||
+| 4. Actor saves the information. ||
+|| 5. System updates the information in the database. |
+|| 6. System gives confirmation to the actor and shows the updated information. |
+| 7. Actor receives updated information. ||
+
+## Exception:
+User not logged in or network error.
+
+## Pre-condition:
+User is logged in and in his created camp page.
+
+## Post-condition:
+* **Successful:** Redirect to the specific campground page with a success flash message.
+* **Unsuccessful:** Redirect with an error flash message.
+* **Exception:** Stays on the same page.
+
+-------------------------------------
+
+# Use case name: Delete camp.
+
+**Actor:** Camper (User).
+
+**Scope:** Software System.
+
+**Purpose:** A camper needs to delete the camp page whenever he wants to if the campground is not available anymore.
+
+**Type:** Primary.
+
+**Overview:** After navigating to the camp page that user has created, he can choose the delete option to delete the campground page.
+
+## Typical course of events:
+| Actor’s Action | System Response |
+|---|---|
+| 1. Actor selects the option ‘delete camp’. ||
+|| 2. System asks for the confirmation. |
+| 3. Actor selects the affirmative action and gives the confirmation to the system. ||
+|| 4. System validates the action and clear the information from the database. |
+| 5. Actor receives confirmation. ||	
+
+## Exception:
+User not logged in or network error.
+
+## Pre-condition:
+User is logged in and in his created camp page.
+
+## Post-condition:
+* **Successful:** Redirect to the specific campground page with a success flash message.
+* **Unsuccessful:** Redirect with an error flash message.
+* **Exception:** Stays on the same page.
+
+-------------------------------------
+
+# Use case name: Search camp.
+
+**Actor:** Camper (User).
+
+**Scope:** Software System.
+
+**Purpose:** A camper needs to search the campground page in order to visit the page and get all the information he needs to know.
+
+**Type:** Primary.
+
+**Overview:** After navigating to the homepage, camper can write in to the search bar to search for different camp pages.
+
+## Typical course of events:
+| Actor’s Action | System Response |
+|---|---|
+| 1. Actor writes the camp name in the search bar option. ||
+| 2. Actor selects the ‘search’ option to proceed with the search. ||
+|| 3. System shows camp names as required.|
+| 4. Actor selects the camp name as he searches. ||
+|| 5. System takes the actor to the camp page as he searched. |	
+| 6. Actor receives the camp page as he searches. ||
+
+
+## Exception:
+Network error.
+
+## Pre-condition:
+User is logged in and in the campground page or in his profile.
+
+## Post-condition:
+* **Successful**: Redirect to the specific campground page with a success flash message.
+* **Unsuccessful**: Redirect with an error flash message.
+* **Exception**: Stays on the same page.
+
+-------------------------------------
+
