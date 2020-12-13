@@ -1,5 +1,4 @@
-# Use Cases
-## Use Case: View Demographic Information about Specific Campground.
+# Use Case: View Demographic Information about Specific Campground.
 
 **Actors**: Camper
 
@@ -11,7 +10,7 @@
 
 **Overview**: After navigating to a Campground page, camper is able to see demographic information about the campground.
 
-### Typical course of events:
+## Typical course of events:
 
 
 | Actor Action | System Response |
@@ -22,7 +21,7 @@
 
 
 
-### Alternative Courses:
+## Alternative Courses:
 
 3a. Camper searches for a camp and then clicks on "More Info" in of the resulted campgrounds to see if it redirects
 to the page of the camp.
@@ -30,23 +29,23 @@ to the page of the camp.
 3b. As a logged in user, if camper has added campgrounds of his/her own, camper navigates to his/her profile and clicks
 on any of the campgrounds listed under "My Campgrounds" to see if it leads to the camp’s page.
 
-### Exceptions:
+## Exceptions:
 
 * Network error fails to load campground page.
 * Campground deleted before its page loads.
 
-### Pre-condition:
+## Pre-condition:
 
 Camper is in the Homepage.
 
-### Post-conditions:
+## Post-conditions:
 
 * **Successful**: Demographic Information can be seen in the specific Campground page.
 * **Unsuccessful**: Redirect to campgrounds page with flash error message.
 
 -------------------------------------
 
-## Use Case: Send Mail to Camper.
+# Use Case: Send Mail to Camper.
 
 **Actors**: Camper
 
@@ -58,7 +57,7 @@ Camper is in the Homepage.
 
 **Overview**: After navigating to another camper's page, a camper can choose to send email to the particular camper.
 
-### Typical course of events:
+## Typical course of events:
 
 
 | Actor Action | System Response |
@@ -70,19 +69,19 @@ Camper is in the Homepage.
 
 
 
-### Alternative Courses:
+## Alternative Courses:
 
 
-### Exceptions:
+## Exceptions:
 
 * Network error..
 * Sender Camper not logged in.
 
-### Pre-condition:
+## Pre-condition:
 
 Camper is logged in.
 
-### Post-conditions:
+## Post-conditions:
 
 * **Successful**: System redirects to author’s profile with flash message "Mail sent successfully."
 * **Unsuccessful**: System redirects to login page/author’s profile with flash message "You need to be logged in to send mail to a camper"/"Unidentified error. Please try again."
