@@ -230,3 +230,97 @@ User is logged in and in the campground page or in his profile.
 
 -------------------------------------
 
+# Use case: Create account 
+
+**Actors**: Camper
+
+**Scope**: Software system
+
+**Purpose**: A camper needs to visit Campgrounds page to create an account to review, add, delete, edit or post campgrounds.
+
+**Type**: Primary
+
+**Overview**: After navigating to the Campgrounds page, camper can create an account.
+
+## Typical course of events:
+
+| Actor Action | System Response |
+|:--------------|:----------------|
+| 1. Camper goes to the “Campgrounds” page and clicks on "signup" button.| 2. System shows a sign-up form. ||
+| 3. Camper fills up the required fields. |
+| 4. Camper clicks on “submit” button. | 5. System redirects to “Campgrounds” page with flash message “Welcome to BonFyr, User”.| 
+
+## Exceptions: 
+
+1.	Network error.
+
+2.	Camper doesn’t fill all the required fields.
+
+3.	Camper sets a password that’s not six-character long.
+
+## Pre-conditions:
+
+1.	Camper is in the “Campgrounds” page.
+
+2.	Camper has a valid E-mail account.
+
+## Post-conditions:
+
+**Successful**:
+
+1.	Camper is redirected to “Campgrounds” page with flash message “Welcome to BonFyr, User”. 
+
+2.	Once registered, link to the camper’s profile will appear on the right side of the top navigation bar in the form of the camper’s username.
+
+**Unsuccessful**:
+
+1.	Omitting any required fields and clicking on “Submit” will invoke “Field required” messages under required field(s).
+
+2.	Entering an invalid email and clicking “Submit” will notify the user to type in a valid email through a similar form of message.
+
+3.	Any network or unidentified error will redirect the user to the sign-up form with the flash message “An unexpected error occurred. Please try again”.
+
+# Use case: Follow a camper
+
+**Actors**: Camper
+
+**Scope**: Software system
+
+**Purpose**: A camper needs to follow another camper(s) to get notified when the camper posts another campground.
+
+**Type**: Primary
+
+**Overview**: After navigating to the author’s profile, a camper can choose to follow the author. 
+
+## Typical course of events:
+
+| Actor Action | System Response |
+|:--------------|:----------------|
+| 1. Camper navigate to a Campground page and clicks on the author’s profile link under “Submitted by”. |  2. System opens author’s profile page. ||
+| 3. Camper clicks on “Follow camper” button. | 4. System turns the “follow” button to “Following” and shows a flash message saying “You are now following User”.|
+
+## Exceptions: 
+
+1.	User isn’t registered.
+
+2.	Network error.
+
+## Pre-conditions:
+
+1.	User needs to be registered.
+
+## Post-conditions: 
+
+**Successful:**
+
+1.	Follow” button turns to “Following” and flash message appears saying “You are now following User”.
+
+2.	User receives a new notification if followed camper posts a new campground.
+
+**Unsuccessful:**
+
+1.	If the user(follower) is not registered, this will lead to the Sign In form with the flash message “You can follow a camper only if you are signed in.”
+
+2.	If there is a network or unidentified error, the system redirects to the same page with the flash message “An unexpected error occurred. Try again”.
+
+
