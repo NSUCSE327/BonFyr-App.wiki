@@ -323,4 +323,94 @@ User is logged in and in the campground page or in his profile.
 
 2.	If there is a network or unidentified error, the system redirects to the same page with the flash message “An unexpected error occurred. Try again”.
 
+# Use Case: Review or Rate Camp.
 
+**Actors**: Camper
+
+**Scope**: Software system
+
+**Purpose**: A camper needs to visit a camp’s page and view its rating and review, so that he/she can decide if the camp would be an ideal choice.
+
+**Type**: Primary
+
+**Overview**: Review or Rate camp is the user based feature where one user can Share their experience also give a rating of it
+
+## Typical course of events:
+
+
+| Actor Action | System Response |
+|:--------------|:----------------|
+| 1. From Homepage, click on "View our Campgrounds" button.| 2. System redirects to the "Campgrounds page". ||
+| 3. Camper clicks on "review" button in the desired Campground thumbnail.| 4. System redirects to the Campground's review comment box. 
+| 5. Camper can see writing box and enter button to submit the review|
+
+
+
+## Alternative Courses:
+
+3a. Camper searches for a camp and then clicks on "More Info" in of the resulted campgrounds to see if it redirects
+to the page of the camp.
+
+3b. As a logged in user, if camper has added campgrounds of his/her own, camper navigates to his/her profile and clicks
+on any of the campgrounds listed under "My Campgrounds" to see if it leads to the camp’s page.
+
+## Exceptions:
+
+* Network error fails to load campground page.
+* Campground deleted before its page loads.
+*Camper previously did not visit this camp
+## Pre-condition:
+
+Camper is in the Homepage.
+
+## Post-conditions:
+
+* **Successful**: Successfully submitted the review.
+* **Unsuccessful**: Redirect to campgrounds page with flash error message.
+
+# Use Case: Add Camp to Wishlist
+
+**Actors**: Camper
+
+**Scope**: Software system
+
+**Purpose**: A camper can have their own personal camp to follow and a saved linked of them to find it easily
+
+**Type**: Primary
+
+**Overview**: This feature will allow user to add a camp in his personal wishlist that he she wants to visit later
+
+## Typical course of events:
+
+
+| Actor Action | System Response |
+|:--------------|:----------------|
+| 1. From Homepage, click on "View our Campgrounds" button.| 2. System redirects to the "Campgrounds page". ||
+| 3. Camper clicks on "Add to wishlist" button in the desired Campground thumbnail.| 4. System redirects to the Campground's page. 
+| 5. Camper can see the button is now showing added to list|
+
+
+
+## Alternative Courses:
+
+3a. Camper searches for a camp and then clicks on "More Info" in of the resulted campgrounds to see if it redirects
+to the page of the camp.
+
+3b. As a logged in user, if camper has added campgrounds of his/her own, camper navigates to his/her profile and clicks
+on any of the campgrounds listed under "My Campgrounds" to see if it leads to the camp’s page.
+
+## Exceptions:
+
+* Network error fails to load campground page.
+* Campground deleted before its page loads.
+
+## Pre-condition:
+
+Camper is in the Homepage.
+
+## Post-conditions:
+
+* **Successful**: Add to wishlist.
+* **Unsuccessful**: Redirect to campgrounds page with flash error message.
+
+-------------------------------------
