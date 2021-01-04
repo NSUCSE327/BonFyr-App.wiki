@@ -3,14 +3,24 @@
 Mocha is an old and widely used testing framework for node applications. It supports asynchronous operations like callbacks, promises, and async/await. It is a highly extensible and customizable framework that supports different assertions and mocking libraries.
 ## Installation
 To install it, open command prompt and type the following command:  
-![Screenshot 2021-01-04 112017](https://user-images.githubusercontent.com/62658673/103507530-9e677b00-4e89-11eb-90bc-1f06695513d7.png)
+```
+# Installs globally
+npm install mocha -g
+
+# installs in the current directory
+npm install mocha --save-dev
+```
 ## How to use Mocha?
 In order to use this framework in your application:
 
 * Open the root folder of your project and create a new folder called test in it.
 * Inside the test folder, create a new file called test.js which will contain all the code related to testing.
 * open package.json and add the following line in the scripts block.
-![Screenshot 2021-01-04 123946](https://user-images.githubusercontent.com/62658673/103507700-f3a38c80-4e89-11eb-8784-e1d164005006.png)
+```
+"scripts": {
+"test": "mocha --recursive --exit"
+}
+```
 ## Example
 ```
 // Requiring module 
