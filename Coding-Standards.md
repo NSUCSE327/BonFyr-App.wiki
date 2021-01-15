@@ -35,11 +35,11 @@ function myFunction(a, b)
 
 ### **Constant Name:**
 
-Constant names should be written in UPPERCASE. Multiple words should be separated with underscores.
+Constant names should be written in camelCase.
 
 Example: 
 
-const USER_AGE = 30;
+const userAge = 30;
 
 ###  **Class Name:** 
 
@@ -51,14 +51,14 @@ Class UserStory {…..}
 
 ### **Indentation:** 
 
-2-space indentation should be used. 
+4-space indentation should be used. 
 
 Example: 
 
 function myFunction(a, b) 
 
 {
-..return a * b;    
+....return a * b;    
 }
 
 ### Line Length:
@@ -67,7 +67,7 @@ Line length should be less than 80. If a statement does not fit on one line, it 
 
 ### **Module Name:**
 
-Module names should be written in lower case. Multiple words should be separated with underscores.
+Module names should be written in lower case. Multiple words should be written in camelCase.
 
 Example: 
 
@@ -90,7 +90,7 @@ var a = b + c;
 
 ### Statement Rules for simple statements:
 
-Simple statements should always end with semicolon.
+Simple statements should preferrably end with semicolon.
 
 Example: 
 
